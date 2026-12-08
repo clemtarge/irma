@@ -1,0 +1,3 @@
+# Treat serialized records and archives as binary: no text conversion or merges.
+*.pkl binary
+*.tar.gz binary

@@ -1,0 +1,22 @@
+{
+    "label": {
+        "x_ankle_left": 0,
+        "x_ankle_right": 1,
+        "x_belt": 2,
+        "x_chest": 3,
+        "y_ankle_left": 4,
+        "y_ankle_right": 5,
+        "y_belt": 6,
+        "y_chest": 7,
+        "z_ankle_left": 8,
+        "z_ankle_right": 9,
+        "z_belt": 10,
+        "z_chest": 11
+    },
+    "static_labels": {},
+    "continuous_static_labels": {},
+    "discrete_static_labels": {},
+    "discrete_static_values": {},
+    "discrete_dynamic_labels": {},
+    "discrete_dynamic_values": {}
+}

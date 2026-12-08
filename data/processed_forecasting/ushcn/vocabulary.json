@@ -1,0 +1,15 @@
+{
+    "label": {
+        "snow": 0,
+        "snwd": 1,
+        "prcp": 2,
+        "tmax": 3,
+        "tmin": 4
+    },
+    "static_labels": {},
+    "continuous_static_labels": {},
+    "discrete_static_labels": {},
+    "discrete_static_values": {},
+    "discrete_dynamic_labels": {},
+    "discrete_dynamic_values": {}
+}

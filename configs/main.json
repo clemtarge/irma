@@ -1,0 +1,184 @@
+{
+  "forecast/mimic3": {
+    "lr": 0.020376400380602636,
+    "weight_decay": 0.0001269206000771791,
+    "mask_rate": 0.1,
+    "lambda_ce": 0.013270360549051443,
+    "scheduler": "inverse_sqrt",
+    "warmup_epochs": 4.295446028104324,
+    "origin": 1440,
+    "window": 2880,
+    "small": {
+      "width": 32,
+      "layers": 2,
+      "heads": 2,
+      "bins": 500,
+      "batch_size": 64,
+      "accumulation_steps": 1
+    },
+    "big": {
+      "width": 512,
+      "layers": 4,
+      "heads": 8,
+      "bins": 50,
+      "batch_size": 64,
+      "accumulation_steps": 2
+    }
+  },
+  "forecast/physionet": {
+    "lr": 0.021889556462422202,
+    "weight_decay": 0.006372387238846821,
+    "mask_rate": 0.4,
+    "lambda_ce": 0.6408503121651999,
+    "scheduler": "inverse_sqrt",
+    "warmup_epochs": 9.806881237248799,
+    "origin": 1440,
+    "window": 2880,
+    "small": {
+      "width": 32,
+      "layers": 2,
+      "heads": 2,
+      "bins": 500,
+      "batch_size": 64,
+      "accumulation_steps": 1
+    },
+    "big": {
+      "width": 512,
+      "layers": 4,
+      "heads": 8,
+      "bins": 50,
+      "batch_size": 64,
+      "accumulation_steps": 2
+    }
+  },
+  "forecast/ushcn": {
+    "lr": 0.005286880483832822,
+    "weight_decay": 0.00024613711577897636,
+    "mask_rate": 0.3,
+    "lambda_ce": 0.7469018272343977,
+    "scheduler": "inverse_sqrt",
+    "warmup_epochs": 2.459425201142136,
+    "origin": 24,
+    "window": 25,
+    "small": {
+      "width": 32,
+      "layers": 2,
+      "heads": 2,
+      "bins": 500,
+      "batch_size": 64,
+      "accumulation_steps": 1
+    },
+    "big": {
+      "width": 128,
+      "layers": 16,
+      "heads": 4,
+      "bins": 250,
+      "batch_size": 64,
+      "accumulation_steps": 1
+    }
+  },
+  "forecast/activity": {
+    "lr": 0.0057693857155944744,
+    "weight_decay": 3.799105372845899e-05,
+    "mask_rate": 0.25,
+    "lambda_ce": 0.7516976741863647,
+    "scheduler": "inverse_sqrt",
+    "warmup_epochs": 9.038169160011492,
+    "origin": 30,
+    "window": 40,
+    "small": {
+      "width": 32,
+      "layers": 2,
+      "heads": 2,
+      "bins": 500,
+      "batch_size": 64,
+      "accumulation_steps": 1
+    },
+    "big": {
+      "width": 256,
+      "layers": 8,
+      "heads": 8,
+      "bins": 50,
+      "batch_size": 64,
+      "accumulation_steps": 1
+    }
+  },
+  "mortality/mimic3": {
+    "lr": 0.007121479956088483,
+    "weight_decay": 4.935917248590772e-05,
+    "mask_rate": 0.2,
+    "lambda_ce": 0.925736412098219,
+    "scheduler": "constant",
+    "warmup_epochs": 0,
+    "origin": 1440,
+    "window": 2880,
+    "small": {
+      "width": 32,
+      "layers": 2,
+      "heads": 2,
+      "bins": 500,
+      "batch_size": 64,
+      "accumulation_steps": 1
+    },
+    "big": {
+      "width": 128,
+      "layers": 8,
+      "heads": 2,
+      "bins": 500,
+      "batch_size": 64,
+      "accumulation_steps": 1
+    }
+  },
+  "mortality/physionet": {
+    "lr": 0.0420932418953754,
+    "weight_decay": 0.001233737611826064,
+    "mask_rate": 0.2,
+    "lambda_ce": 0.5693068906088112,
+    "scheduler": "inverse_sqrt",
+    "warmup_epochs": 1.145177811018765,
+    "origin": 1440,
+    "window": 2880,
+    "small": {
+      "width": 32,
+      "layers": 2,
+      "heads": 2,
+      "bins": 500,
+      "batch_size": 64,
+      "accumulation_steps": 1
+    },
+    "big": {
+      "width": 64,
+      "layers": 2,
+      "heads": 2,
+      "bins": 500,
+      "batch_size": 64,
+      "accumulation_steps": 1
+    }
+  },
+  "los_gt3/physionet": {
+    "lr": 0.009488803337757694,
+    "weight_decay": 0.0003351129223025831,
+    "mask_rate": 0.1,
+    "lambda_ce": 0.5554354683050653,
+    "scheduler": "constant",
+    "warmup_epochs": 0,
+    "origin": 1440,
+    "window": 2880,
+    "small": {
+      "width": 32,
+      "layers": 2,
+      "heads": 2,
+      "bins": 500,
+      "batch_size": 64,
+      "accumulation_steps": 1
+    },
+    "big": {
+      "width": 64,
+      "layers": 8,
+      "heads": 4,
+      "bins": 500,
+      "batch_size": 64,
+      "accumulation_steps": 1
+    }
+  }
+}

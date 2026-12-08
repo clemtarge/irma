@@ -1,0 +1,10 @@
+# Python 3.11. PyTorch includes its CUDA dependencies.
+torch==2.10.0
+numpy==1.26.4
+pandas==2.2.0
+scikit-learn==1.5.2
+tqdm==4.66.5
+
+# Preprocessing notebooks.
+notebook>=7,<8
+matplotlib==3.9.2

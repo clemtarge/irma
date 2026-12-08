@@ -1,0 +1,73 @@
+{
+    "label": {
+        "age": 0,
+        "gender": 1,
+        "height": 2,
+        "icutype": 3,
+        "albumin": 4,
+        "alp": 5,
+        "alt": 6,
+        "ast": 7,
+        "bilirubin": 8,
+        "bun": 9,
+        "cholesterol": 10,
+        "creatinine": 11,
+        "diasabp": 12,
+        "fio2": 13,
+        "gcs": 14,
+        "glucose": 15,
+        "hco3": 16,
+        "hct": 17,
+        "hr": 18,
+        "k": 19,
+        "lactate": 20,
+        "map": 21,
+        "mechvent": 22,
+        "mg": 23,
+        "na": 24,
+        "nidiasabp": 25,
+        "nimap": 26,
+        "nisysabp": 27,
+        "paco2": 28,
+        "pao2": 29,
+        "ph": 30,
+        "platelets": 31,
+        "resprate": 32,
+        "sao2": 33,
+        "sysabp": 34,
+        "temp": 35,
+        "troponini": 36,
+        "troponint": 37,
+        "urine": 38,
+        "wbc": 39,
+        "weight": 40
+    },
+    "static_labels": {
+        "age": 0,
+        "gender": 1,
+        "height": 2,
+        "icutype": 3
+    },
+    "continuous_static_labels": {
+        "age": 0,
+        "height": 2
+    },
+    "discrete_static_labels": {
+        "gender": 1,
+        "icutype": 3
+    },
+    "discrete_static_values": {
+        "none": 0,
+        "gender_-1.0": 1,
+        "gender_0.0": 2,
+        "gender_1.0": 3,
+        "icutype_1.0": 4,
+        "icutype_2.0": 5,
+        "icutype_3.0": 6,
+        "icutype_4.0": 7
+    },
+    "discrete_dynamic_labels": {},
+    "discrete_dynamic_values": {
+        "none": 0
+    }
+}

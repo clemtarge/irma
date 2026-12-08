@@ -1,0 +1,41 @@
+# Ignore new data files; public data already tracked remain versioned.
+/data/*
+!/data/README.md
+*mimic*/
+*MIMIC*/
+
+# Training artifacts.
+/outputs/
+/results/
+/checkpoints/
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.parquet
+*.csv
+*.tsv
+*.h5
+*.hdf5
+*.zip
+*.tar
+*.gz
+
+# Local development files.
+/blog-post/
+/tests/
+/tools/
+.env*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+.cache/
+*.egg-info/
+build/
+dist/
+.DS_Store
