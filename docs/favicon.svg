@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>IRMA crystal ball</title>
+  <defs>
+    <radialGradient id="orb" cx="35%" cy="25%" r="80%">
+      <stop offset="0" stop-color="#e9d5ff"/>
+      <stop offset=".45" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#5b21b6"/>
+    </radialGradient>
+    <linearGradient id="stand" x2="0" y2="1">
+      <stop stop-color="#fcd34d"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M18 45h28l7 12q-21 10-42 0Z"
+        fill="url(#stand)" stroke="#92400e" stroke-width="1.5"/>
+
+  <circle cx="32" cy="27" r="23"
+          fill="url(#orb)" stroke="#6d28d9" stroke-width="1.5"/>
+
+  <path d="M14 24a19 19 0 0 1 14-15"
+        fill="none" stroke="#fff" stroke-width="3"
+        stroke-linecap="round" opacity=".65"/>
+
+  <path d="m39 14 2.5 7.5L49 24l-7.5 2.5L39 34l-2.5-7.5L29 24l7.5-2.5Z"
+        fill="#fff" opacity=".95"/>
+  <path d="m23 31 1.5 4.5L29 37l-4.5 1.5L23 43l-1.5-4.5L17 37l4.5-1.5Z"
+        fill="#f5eaff" opacity=".8"/>
+</svg>

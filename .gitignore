@@ -1,0 +1,7 @@
+# Local development artifacts.
+.env*
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+.DS_Store
